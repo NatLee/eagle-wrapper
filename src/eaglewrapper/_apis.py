@@ -5,10 +5,10 @@ whatever Eagle adds inside a generation is tied to the Eagle build that brought 
 So for each generation this module records where its endpoints live, the first Eagle
 build that has it, and the newest Eagle build whose additions this release wraps.
 
-The code (endpoint paths, error hints), setup.py (PyPI summary and links) and the
-README all take these facts from here, and a test checks the README against them.
+The code (endpoint paths, error hints), setup.py (PyPI summary and links) and
+docs/versioning.md all take these facts from here, and a test checks that page against them.
 The major number of EagleWrapper's own version is the newest generation listed here
-(a test checks that too); see "Versioning" in the README.
+(a test checks that too); see docs/versioning.md.
 
 This file imports nothing from the rest of the package, so setup.py can load it on
 its own without installing the package's dependencies.

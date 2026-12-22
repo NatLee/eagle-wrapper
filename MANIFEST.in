@@ -3,4 +3,5 @@ include *.md
 include LICENSE
 include src/eaglewrapper/py.typed
 recursive-include tests *.py
+recursive-include docs *.md
 recursive-include docs/images *.png
