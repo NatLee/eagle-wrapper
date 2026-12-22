@@ -38,7 +38,7 @@ class TestSupportedApis(unittest.TestCase):
 
 
 class TestVersionFollowsTheApi(unittest.TestCase):
-    """README "Versioning": the major number is the newest Eagle API generation this release speaks."""
+    """docs/versioning.md: the major number is the newest Eagle API generation this release speaks."""
 
     def test_major_version_is_the_newest_generation(self):
         major = int(eaglewrapper.__version__.split('.')[0])

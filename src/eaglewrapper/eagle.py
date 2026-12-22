@@ -7,7 +7,7 @@ Compatibility with 1.1.1
 ------------------------
 The V1 methods keep a few odd behaviours on purpose, because 1.1.1 had them and existing
 scripts may rely on them. This is the full list; each one may change only in a new major
-version (see "Versioning" in the README), and "Upgrading from 1.1.1" there tells users.
+version (see docs/versioning.md), and docs/upgrading.md tells users.
 
 * A failure reported by Eagle does not raise by default: status-only calls return
   ``False``, the others return the reply's ``data`` (``None`` for
